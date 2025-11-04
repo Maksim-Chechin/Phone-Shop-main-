@@ -1,0 +1,35 @@
+@use './variables' as *;
+.btnCart {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: $colorBtnCart;
+  color: rgb(246, 246, 246);
+  font-size: 14px;
+  font-weight: 500;
+
+  &:hover {
+    opacity: 0.9
+  }
+}
+
+.btnLike {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: 1px 1px 20px 0 rgba(0, 0, 0, 0.1);
+  background: rgb(246, 246, 246) url('@/assets/icons/love.svg') no-repeat center / 60%;
+  &:hover {
+    background: rgb(246, 246, 246) url('@/assets/icons/LoveRed.svg') no-repeat center / 70%;
+  }
+}
+
+

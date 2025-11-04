@@ -1,0 +1,11 @@
+<template>
+  <div>
+    <h1 v-if="authStore.user">Вы вошли как: {{ authStore.user.email }}</h1>
+    <h1 v-else>Вы не вошли</h1>
+  </div>
+</template>
+
+<script setup>
+import { useAuthStore } from '@/stores/auth'
+const authStore = useAuthStore()
+</script>

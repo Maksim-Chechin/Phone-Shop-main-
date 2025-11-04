@@ -1,0 +1,21 @@
+html {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #222;
+  background: rgb(246, 246, 246);
+  min-height: 100vh;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 400;
+}
